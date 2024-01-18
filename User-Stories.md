@@ -18,7 +18,7 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` modal:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the log-in form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-in form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -54,7 +54,7 @@
     * I can view the ten most recently posted Toasts.
       * So that I can view the activity of the bread community.
 
-* As a logged in user, I want to be able to be given a feed of Toasts from my subbreadits. 
+* As a logged in user, I want to be given a feed of Toasts from my subbreadits. 
   * When I'm on the `/` page:
     * I can view the ten most recently posted Toasts that I'm interested in.
 
@@ -83,14 +83,14 @@
 ### Create Comments
 
 * As a logged in user, I want to be able to post new Comments.
-  * When I'm on the `/posts/:postid/new-comment` modal:
+  * When I'm on the `/toasts/:id/new-comment` modal:
     * I can write and submit a new Comment.
       * So that I can share my thoughts and memes with my friends.
 
 ### Viewing Comments
 
 * As a logged in _or_ logged out user, I want to be able to view Comments on posts.
-  * When I'm on the `/posts/:postid` page:
+  * When I'm on the `/toasts/:id` page:
     * I can view the associated Comments.
       * So that I can read and interact with the thoughts and memes of my friends.
 
@@ -98,7 +98,7 @@
 ### Updating Comments
 
 * As a logged in user, I want to be able to edit my Comments by clicking an Edit button associated with the Comment anywhere that Comment appears.
-  * When I'm on the `/posts/:postid` page:
+  * When I'm on the `/toasts/:id` page:
     * I can click "Edit" to make permanent changes to Comments I have posted.
       * So that I can fix any errors I make in my Comments.
     * The comment will indicate that it has been updated with an (Edited) indicator next to the Edit button.
@@ -106,7 +106,7 @@
 ### Deleting Comments
 
 * As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment anywhere that Comment appears.
-  * When I'm on the `/posts/:postid` page:
+  * When I'm on the `/toasts/:id` page:
     * I can click "Delete" to permanently delete a Comment I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
@@ -114,16 +114,16 @@
 
 ### Create Subscription
 
-* As a logged in user, I want to be able to Subscribe to a Subreadit by clicking a Subscribe button associated with the Subreadit page I am on.
-  * When I'm on the `/subreadit` page:
-    * I can choose to subscribe to a specific subreadit and curate my feed.
+* As a logged in user, I want to be able to Subscribe to a Subbreadit by clicking a Subscribe button associated with the Subbreadit page I am on.
+  * When I'm on the `/` or `/subbreadit/:id` pages:
+    * I can choose to subscribe to a specific subbreadit and curate my feed.
       * So that I can share my thoughts and memes with my friends about a specific topic.
 
 ### Deleting Subscriptions
 
-* As a logged in user, I want to be able to delete my Subscription by clicking an Unsubscribe button associated with the Subreadit anywhere that Subreadit appears.
-  * When I'm on the `/subreadit` page:
-    * I can click "Unsubscribe" to permanently unsubscribe from any subreadits I am subscribed to.
+* As a logged in user, I want to be able to delete my Subscription by clicking an Unsubscribe button associated with the Subbreadit anywhere that Subbreadit appears.
+  * When I'm on the `/subbreadit` page:
+    * I can click "Unsubscribe" to permanently unsubscribe from any subbreadits I am subscribed to.
       * So that when I realize I am tired of seeing those kinds of posts, I can easily remove them from my curated feed.
 
 
@@ -131,7 +131,7 @@
 
 ### Create Subbreadit
 * As a logged in user, I want to be able to create a new Subbreadit.
-    * When I'm on the `/subbreadits/new` page:
+    * When I'm on the `/subbreadits/new` modal:
         * I can give my subbreadit a name and description.
         * As creator of the subbreadit I will be a moderator by default
 
@@ -148,4 +148,4 @@
 
 ### Delete a Subbreadit
 * As a logged in user that is a moderator of a subbreadit I can:
-    * Remove a Subbreadit and its associated posts/comments from the website
+    * Remove a Subbreadit and its associated toasts/comments from the website
