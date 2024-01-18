@@ -38,9 +38,70 @@
     * I can log out of my account and be redirected to a page displaying recent Toasts.
       * So that I can easily log out to keep my information secure.
 
+# User Stories
+
+## Subbreadits
+
+### Create Subbreadit
+* As a logged in user, I want to be able to create a new Subbreadit.
+    * When I'm on the `/subbreadits/new` page:
+        * I can give my subbreadit a name and description.
+        * As creator of the subbreadit I will be a moderator by default
+
+
+### Viewing Subbreadits
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent posts on the subbreadit
+
+
+### Edit the details of a Subbreadit
+* As a logged in user that is a moderator of a subbreadit I can:
+    * Change the name of the subbreadit
+    * Change the description of the subbreadit
+
+
+### Delete a Subbreadit
+* As a logged in user that is a moderator of a subbreadit I can:
+    * Remove a Subbreadit and its associated posts/comments from the website
+
+
 ## Toasts
 
-## Subreadits
+### Create Toasts
+
+* As a logged in user, I want to be able to post new Toasts.
+  * When I'm on the `/subbreadits/:subbreadit_id/toasts/new` page:
+    * I can write and submit a new Toast.
+      * So I can share all the pertinent bread info
+
+### Viewing Toasts
+
+* As a logged out user, I want to be able to view a selection of the most recent popular Toasts from all subbreadits.
+  * When I'm on the `/` page:
+    * I can view the ten most recently posted Toasts.
+      * So that I can view the activity of the bread community.
+
+* As a logged in user, I want to be able to be given a feed of Toasts from my subbreadits. 
+  * When I'm on the `/` page:
+    * I can view the ten most recently posted Toasts that I'm interested in.
+
+* As a logged in _or_ logged out user, I want to be able to view a specific Toast and its associated comments.
+  * When I'm on the `/toasts/:id` page:
+    * I can view the content of the Toast, as well as the associated comments.
+
+
+### Updating Toasts
+
+* As a logged in user, I want to be able to edit my Toasts by clicking an Edit button associated with the Toast anywhere that Toast appears.
+  * When I'm on the `/toasts`, `/toasts/:id`, or `/users/:id/toasts` pages:
+    * I can click "Edit" to make permanent changes to Toasts I have posted.
+      * So that I can fix any errors I make in my Toasts.
+
+### Deleting Toasts
+
+* As a logged in user, I want to be able to delete my Toasts by clicking a Delete button associated with the Toast anywhere that Toast appears.
+  * When I'm on the `/toasts`, `/toasts/:id`, or `/users/:id/toasts` pages:
+    * I can click "Delete" to permanently delete a Toast I have posted.
+      * So that when I realize I made a bad Toast I can take it back.
 
 ## Comments
 
