@@ -36,31 +36,7 @@
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent Toasts.
-      * So that I can easily log out to keep my information secure.
-
-## Subbreadits
-
-### Create Subbreadit
-* As a logged in user, I want to be able to create a new Subbreadit.
-    * When I'm on the `/subbreadits/new` page:
-        * I can give my subbreadit a name and description.
-        * As creator of the subbreadit I will be a moderator by default
-
-
-### Viewing Subbreadits
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent posts on the subbreadit
-
-
-### Edit the details of a Subbreadit
-* As a logged in user that is a moderator of a subbreadit I can:
-    * Change the name of the subbreadit
-    * Change the description of the subbreadit
-
-
-### Delete a Subbreadit
-* As a logged in user that is a moderator of a subbreadit I can:
-    * Remove a Subbreadit and its associated posts/comments from the website
-
+      * So that I can easily log out to keep my information secure
 
 ## Toasts
 
@@ -100,6 +76,7 @@
   * When I'm on the `/toasts`, `/toasts/:id`, or `/users/:id/toasts` pages:
     * I can click "Delete" to permanently delete a Toast I have posted.
       * So that when I realize I made a bad Toast I can take it back.
+
 
 ## Comments
 
@@ -148,3 +125,27 @@
   * When I'm on the `/subreadit` page:
     * I can click "Unsubscribe" to permanently unsubscribe from any subreadits I am subscribed to.
       * So that when I realize I am tired of seeing those kinds of posts, I can easily remove them from my curated feed.
+
+
+## Subbreadits
+
+### Create Subbreadit
+* As a logged in user, I want to be able to create a new Subbreadit.
+    * When I'm on the `/subbreadits/new` page:
+        * I can give my subbreadit a name and description.
+        * As creator of the subbreadit I will be a moderator by default
+
+
+### Viewing Subbreadits
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent posts on the subbreadit
+
+
+### Edit the details of a Subbreadit
+* As a logged in user that is a moderator of a subbreadit I can:
+    * Change the name of the subbreadit
+    * Change the description of the subbreadit
+
+
+### Delete a Subbreadit
+* As a logged in user that is a moderator of a subbreadit I can:
+    * Remove a Subbreadit and its associated posts/comments from the website
