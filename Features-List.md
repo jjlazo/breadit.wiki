@@ -14,7 +14,7 @@ Breadit, a Reddit clone, is a website for users to share thoughts, engage in det
 
 * Logged in users can post subbreadits.
 * Logged in users can delete their own subbreadits.
-* Logged in users can subscribe to subbreadits.
+* Logged in users can subscribe and unsubscribe to subbreadits.
 * All users can view and search all subbreadits on the site.
 
 ## 4. Toasts/Posts
