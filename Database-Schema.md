@@ -59,8 +59,9 @@
 | id            | integer   | not null, primary key          |
 | title         | string    | not null                       |
 | body          | string    | not null                       |
+| image_url     | string    |                                |
 | user_id       | integer   | not null, foreign key          |
-| subbreadit_id  | integer   | not null                       |
+| subbreadit_id | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  |                                |
 
