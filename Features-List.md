@@ -1,6 +1,6 @@
 # MVP List
 
-Breadit, a Reddit clone, is a website for users to share thoughts, engage in detailed discussions, post memes pertaining to bread.
+Breadit, a Reddit clone, is a website for users to share thoughts, engage in detailed discussions, and post memes pertaining to bread.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
@@ -12,7 +12,7 @@ Breadit, a Reddit clone, is a website for users to share thoughts, engage in det
 
 ## 2. Subbreadits
 
-* Logged in users can post subbreadits.
+* Logged in users can create subbreadits.
 * Logged in users can delete their own subbreadits.
 * Logged in users can subscribe and unsubscribe to subbreadits.
 * All users can view and search all subbreadits on the site.
@@ -31,5 +31,5 @@ Breadit, a Reddit clone, is a website for users to share thoughts, engage in det
 
 ## 5. Bonus Features
 
-* Display posts pertaining to subscribed subreddits first when viewing the home page.
+* Display posts pertaining to subscribed subreaddits first when viewing the home page.
 * Display specific info about a subbreadit like the numbers of members, members that are currently online, and the size of the subbreadit relative to the other subbreadits.
