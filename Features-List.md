@@ -17,19 +17,19 @@ Breadit, a Reddit clone, is a website for users to share thoughts, engage in det
 * Logged in users can subscribe and unsubscribe to subbreadits.
 * All users can view and search all subbreadits on the site.
 
-## 4. Toasts/Posts
+## 3. Toasts/Posts
 
 * Logged in users can post toasts.
 * Logged in users can remove and update their own toasts.
 * All users can see toasts and their comments.
 
-## 3. Comments
+## 4. Comments
 
 * Logged in users can post comments on toasts.
 * Logged in users can edit and delete their own comments.
 * All users can view comments on toasts.
 
-## 6. Bonus Features
+## 5. Bonus Features
 
 * Display posts pertaining to subscribed subreddits first when viewing the home page.
 * Display specific info about a subbreadit like the numbers of members, members that are currently online, and the size of the subbreadit relative to the other subbreadits.
