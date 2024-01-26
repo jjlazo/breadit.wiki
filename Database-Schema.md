@@ -28,10 +28,8 @@
 
 | column name   | data type | details                 |
 |---------------|-----------|-------------------------|
-|id             | integer   | not null, primary key   |
 |user_id        | integer   | not null, foreign key   |
-|subbreadit_id   | integer   | not null, foreign key   |
-|created_at     | datetime  | not null                |
+|subbreadit_id   | integer   | not null, foreign key  |
 
 * `user_id` references `users` table
 * `subbreadit_id` references `subbreadit` table
